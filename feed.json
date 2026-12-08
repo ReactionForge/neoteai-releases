@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "product": "k7c-rk3588-v3",
+  "target": "rk3588-lubancat5-bullseye-arm64",
+  "version": "3.1.0",
+  "build_seq": 1796699340,
+  "git_commit": "f1b2d5308efe6d3f81f6cbb0f886ac597a9f931c",
+  "built_at": "2026-12-08T03:09:02Z",
+  "bundle_name": "neoteai-v3.1.0.ota",
+  "bundle_url": "https://github.com/ReactionForge/neoteai-releases/releases/download/v3.1.0/neoteai-v3.1.0.ota",
+  "bundle_sha256": "40c2f6796d74013ae349de828dae2b5e96ae701dafac7e386b1e67c181991313",
+  "size_bytes": 9059328,
+  "release_notes": "1. 规范 OTA 版本号体系与界面布局，新增联网自动检查更新弹窗\n2. 优化七路相机 LIVE 并发预览管线，吞吐提升至 255 FPS+\n3. 升级 Ego 头带真实 3D 模型与 WebGL2 渲染器"
+}
